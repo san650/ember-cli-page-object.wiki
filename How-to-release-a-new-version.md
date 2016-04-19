@@ -22,7 +22,13 @@
   $ npm publish
   ```
 
-6. Generate the documentation using `npm run docs`, commit the changes to the `gh-pages` branch and publish the new documentation.
+6. Update the documentation site
+  1. Checkout the `gh-pages` branch and pull the latest from GitHub
+  2. Checkout `master`
+  3. Generate the documentation using `npm run docs`
+  4. If you're releasing a minor or major version (but not a patch version), update `_data/navs.yml` with the navigation for the new version at the top of the file. (This populates the sidebar nav for that version, includes the version in the version switcher dropdown, and redirects the homepage to the new version's docs.) 
+  5. Commit the changes to the `gh-pages` branch
+  6. Push the `gh-pages` branch to GitHub, which publishes the new documentation.
 7. Send a tweet
 8. Add a comment on Ember's slack (#announcements)
 9. Add a comment to each released PR from people that are not maintainers
