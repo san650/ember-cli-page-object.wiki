@@ -22,6 +22,7 @@
   $ npm publish
   ```
 
-5. Send a tweet
-6. Add a comment on Ember's slack (#announcements)
-7. Add a comment to each released PR from people that are not maintainers
+6. Generate the documentation using `node docs.js`, commit the changes to the `gh-pages` branch and publish the new documentation.
+7. Send a tweet
+8. Add a comment on Ember's slack (#announcements)
+9. Add a comment to each released PR from people that are not maintainers
