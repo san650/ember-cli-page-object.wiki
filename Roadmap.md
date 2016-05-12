@@ -29,3 +29,19 @@
 
 - Ceibo should not be a Bower dependency
 - Import path PR
+
+## Adding some random notes (@san650)
+
+- [ ] More properties: is() prop() triggerEvent() keyEvent()
+- [ ] More default props: is(), etc.
+- [ ] Extend a page
+- [ ] Extend a component
+- [ ] Extend the prototype of component and pages (project wide)
+- [ ] Better errors (improve the error reporting!)
+- [ ] Testing: automate test with different ember-cli versions
+- [ ] Testing: test blueprints
+- [ ] Site: have a nice splash page
+- [ ] Site: Improve API navigation (left menu with every property)
+- [ ] Site: Differentiate API docs with standard docs
+- [ ] Site: Add two pages: Acceptance testing / Component integration testing
+- [ ] Site: Resources page with link to blog posts that mention the addon
