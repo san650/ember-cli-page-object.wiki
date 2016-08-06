@@ -37,7 +37,7 @@
 - [ ] Extend a page
 - [ ] Extend a component
 - [ ] Extend the prototype of component and pages (project wide)
-- [ ] Better errors (improve the error reporting!)
+- [x] Better errors (improve the error reporting!)
 - [ ] Testing: automate test with different ember-cli versions
 - [ ] Testing: test blueprints
 - [ ] Site: have a nice splash page
