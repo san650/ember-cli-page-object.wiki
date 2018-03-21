@@ -9,8 +9,8 @@
     3. Push code to github and push tags
      
         ```bash
-        $ git push github master
-        $ git push --tags github
+        $ git push origin master
+        $ git push --tags origin
         ```
     
     4. Publish release notes in github
