@@ -24,6 +24,12 @@
         $ npm publish
         ```
 
+        If we are publishing an _alpha_ or _beta_ version, we have to set the appropriate tag on publish
+
+        ```
+        $ npm publish --tag beta
+        ```
+
 2. Update the documentation site
     1. Checkout the `gh-pages` branch and pull the latest from GitHub
     2. Checkout `master`
