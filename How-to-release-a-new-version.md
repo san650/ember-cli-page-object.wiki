@@ -38,5 +38,5 @@
     5. Commit the changes to the `gh-pages` branch
     6. Push the `gh-pages` branch to GitHub, which publishes the new documentation.
 7. Send a tweet
-8. Add a comment on Ember's slack (#announcements)
+8. Add a comment on Ember's Discord (#addon-announcements)
 9. Add a comment to each released PR from people that are not maintainers
